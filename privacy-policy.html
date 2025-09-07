@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>紫微自解 iOS 应用隐私政策</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6b5ca5',
+                        secondary: '#8d81ac',
+                        neutral: '#f5f3ff',
+                        dark: '#2d2a37',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .section-divider {
+                height: 1px;
+                background: linear-gradient(90deg, transparent, #6b5ca5, transparent);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 顶部导航 -->
+    <header class="sticky top-0 bg-white/90 backdrop-blur-sm shadow-sm z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-shield text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-primary">紫微自解</h1>
+            </div>
+            <nav>
+                <button id="scrollToTop" class="p-2 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+                    <i class="fa fa-arrow-up"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <!-- 标题部分 -->
+        <div class="text-center mb-12">
+            <h1 class="text-[clamp(1.8rem,5vw,2.5rem)] font-bold text-dark mb-4 text-shadow">紫微自解 iOS 应用隐私政策</h1>
+            <div class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-gray-600 text-sm md:text-base">
+                <p><span class="font-medium">生效日期：</span>[具体生效日期，格式如 2025 年 9 月 10 日]</p>
+                <p><span class="font-medium">最后更新日期：</span>[具体更新日期，格式如 2025 年 9 月 10 日]</p>
+            </div>
+            <div class="mt-6 inline-block bg-neutral px-6 py-3 rounded-lg border border-primary/20">
+                <p class="text-gray-700 leading-relaxed">
+                    欢迎使用 "紫微自解" iOS 应用（以下简称 "本应用"）。本应用专注于为您提供基于紫微斗数的命理分析与解读服务，致力于传承和弘扬传统文化。我们深知您的隐私至关重要，将严格按照本隐私政策收集、使用、存储和保护您的个人信息，确保您的权益得到充分保障。
+                </p>
+            </div>
+        </div>
+
+        <!-- 目录导航 -->
+        <div class="bg-white rounded-xl shadow-md p-6 mb-10">
+            <h2 class="text-xl font-semibold mb-4 text-primary flex items-center">
+                <i class="fa fa-list-ul mr-2"></i>目录
+            </h2>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                <li><a href="#section1" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>一、我们收集的信息
+                </a></li>
+                <li><a href="#section2" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>二、信息的使用目的
+                </a></li>
+                <li><a href="#section3" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>三、信息的共享与披露
+                </a></li>
+                <li><a href="#section4" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>四、信息的存储与保护
+                </a></li>
+                <li><a href="#section5" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>五、您的权利
+                </a></li>
+                <li><a href="#section6" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>六、未成年人隐私保护
+                </a></li>
+                <li><a href="#section7" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>七、隐私政策的变更
+                </a></li>
+                <li><a href="#section8" class="text-gray-700 hover:text-primary flex items-center transition-colors">
+                    <i class="fa fa-angle-right mr-2 text-sm"></i>八、联系我们
+                </a></li>
+            </ul>
+        </div>
+
+        <!-- 内容部分 -->
+        <div class="space-y-12">
+            <!-- 第一部分 -->
+            <section id="section1" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-database mr-3"></i>一、我们收集的信息
+                </h2>
+                <p class="mb-4 text-gray-700">
+                    为了实现本应用的核心功能，并为您提供更好的服务体验，在符合 iOS 隐私协议的前提下，我们仅在必要范围内收集以下信息：
+                </p>
+                
+                <div class="ml-4 mb-6">
+                    <h3 class="text-xl font-semibold mb-3 text-dark">（一）您主动提供的信息</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex">
+                            <i class="fa fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-medium">命理测算信息：</span>当您使用本应用进行紫微斗数测算时，您需要主动输入出生日期（精确到年 / 月 / 日 / 时）、性别等信息。这些信息是进行准确命理分析的基础，缺少它们将无法完成测算服务。
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-medium">账号注册信息（若有）：</span>如果您选择注册账号以便保存个人测算记录、获取个性化服务，我们会收集您注册时使用的手机号码、邮箱地址或第三方账号（如 Apple ID）信息。通过这些信息，我们能够识别您的身份，为您提供持续且个性化的服务。
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-medium">反馈与咨询信息：</span>若您通过本应用的反馈渠道（如意见反馈、在线客服等）与我们联系，您可能会提供姓名、联系方式（手机号码或邮箱）以及详细的反馈内容。我们仅会将这些信息用于回复您的问题、处理您的反馈，不会挪作他用。
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="ml-4">
+                    <h3 class="text-xl font-semibold mb-3 text-dark">（二）应用自动收集的信息</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex">
+                            <i class="fa fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-medium">设备信息：</span>为了确保应用在您的设备上稳定运行，优化性能并解决可能出现的问题，我们会自动收集设备型号（如 iPhone 14）、iOS 系统版本（如 iOS 17.1）、设备唯一标识符（如 IDFA，仅在您明确同意授权的情况下获取，且仅用于统计分析应用的使用情况，不会关联您的个人身份信息）、应用版本号等信息。
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <i class="fa fa-check-circle text-secondary mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-medium">使用行为信息：</span>我们会记录您在本应用内的操作行为，例如您打开应用的频率、使用的具体测算功能模块（如事业运势分析、感情婚姻测算等）、查看的历史测算结果等。这些信息仅用于分析用户行为习惯，以便我们优化应用功能，提升服务质量，不会用于建立您的个人画像或进行精准营销。
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 第二部分 -->
+            <section id="section2" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-bullseye mr-3"></i>二、信息的使用目的
+                </h2>
+                <p class="mb-4 text-gray-700">
+                    我们收集的所有信息仅用于以下合法、正当且必要的目的：
+                </p>
+                
+                <ul class="space-y-4 text-gray-700">
+                    <li class="flex">
+                        <div class="bg-primary/10 p-2 rounded-full mr-4 mt-0.5">
+                            <i class="fa fa-cogs text-primary"></i>
+                        </div>
+                        <div>
+                            <span class="font-medium">提供核心服务：</span>依据您提供的命理测算信息，为您生成准确的紫微斗数命盘，提供专业的命理分析和解读结果，并将您的测算记录进行安全存储，方便您随时查看历史分析报告。
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <div class="bg-primary/10 p-2 rounded-full mr-4 mt-0.5">
+                            <i class="fa fa-line-chart text-primary"></i>
+                        </div>
+                        <div>
+                            <span class="font-medium">保障应用运行与优化体验：</span>通过设备信息和使用行为信息，我们可以监测应用在不同设备上的运行状况，及时发现并解决应用崩溃、卡顿等问题，同时根据您的使用习惯优化功能布局，为您提供更便捷、流畅的使用体验。
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <div class="bg-primary/10 p-2 rounded-full mr-4 mt-0.5">
+                            <i class="fa fa-lock text-primary"></i>
+                        </div>
+                        <div>
+                            <span class="font-medium">账号管理与安全：</span>利用您注册账号时提供的信息，进行身份验证和账号安全管理，防止账号被盗用或出现未经授权的访问，保护您的个人数据安全。
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <div class="bg-primary/10 p-2 rounded-full mr-4 mt-0.5">
+                            <i class="fa fa-comments text-primary"></i>
+                        </div>
+                        <div>
+                            <span class="font-medium">响应反馈与改进服务：</span>根据您反馈的意见和咨询的问题，我们能够了解您的需求和痛点，从而有针对性地改进应用功能，提升服务水平，为您提供更优质的命理服务。
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 第三部分 -->
+            <section id="section3" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-exchange mr-3"></i>三、信息的共享与披露
+                </h2>
+                <p class="mb-4 text-gray-700">
+                    我们郑重承诺，不会将您的个人信息出售、出租或随意共享给任何第三方，仅在以下有限的情况下进行信息共享与披露，并且会采取严格的安全措施保护您的信息：
+                </p>
+                
+                <ul class="space-y-4 text-gray-700">
+                    <li class="flex">
+                        <div class="bg-primary/10 p-2 rounded-full mr-4 mt-0.5">
+                            <i class="fa fa-handshake-o text-primary"></i>
+                        </div>
+                        <div>
+                            <span class="font-medium">第三方服务提供商：</span>为了实现本应用的部分基础功能（如推送通知、数据统计分析等），我们可能会与经过严格筛选且符合隐私保护标准的第三方服务提供商合作。例如，与推送服务提供商合作实现消息推送功能，与数据分析服务商合作了解应用的使用情况和用户行为。这些第三方仅能获取完成服务所必需的您的信息，并且必须遵守我们的隐私政策要求，不得将信息用于其他任何目的。
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <div class="bg-primary/10 p-2 rounded-full mr-4 mt-0.5">
+                            <i class="fa fa-gavel text-primary"></i>
+                        </div>
+                        <div>
+                            <span class="font-medium">法律合规要求：</span>如果因法律法规的明确规定、司法机关或行政部门的合法要求，我们可能需要披露您的个人信息。在这种情况下，我们会在法律允许的范围内，尽最大努力保护您的隐私权益，并确保信息披露符合相关法律程序。
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 第四部分 -->
+            <section id="section4" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-folder-lock mr-3"></i>四、信息的存储与保护
+                </h2>
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold mb-3 text-dark">存储期限</h3>
+                    <p class="text-gray-700">
+                        您的命理测算记录、账号信息等将在您使用本应用期间持续存储。若您选择注销账号，我们将在符合法律法规规定的时间内（一般为自注销申请提交之日起 7 个工作日内），对您的个人信息进行删除或匿名化处理，使其无法再识别到您的个人身份。设备信息和使用行为信息将存储不超过 12 个月，期满后我们会进行匿名化处理，仅保留用于统计分析的汇总数据。
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark">安全保护措施</h3>
+                    <p class="text-gray-700 mb-3">
+                        我们采用了一系列先进的技术和管理措施来保障您的个人信息安全：
+                    </p>
+                    <ul class="space-y-2 text-gray-700 ml-6 list-disc">
+                        <li>在数据传输过程中，使用安全的加密协议（如 HTTPS），防止信息被窃取或篡改</li>
+                        <li>在数据存储环节，对敏感信息进行加密存储，并设置严格的访问权限控制，只有经过授权的工作人员才能访问您的信息</li>
+                        <li>定期对系统进行安全漏洞检测和修复，开展员工隐私保护培训，提高全员的隐私保护意识</li>
+                    </ul>
+                    <p class="text-gray-700 mt-3">
+                        但请您理解，由于技术的局限性以及可能存在的网络攻击等风险，任何网络传输和存储方式都无法做到绝对安全。如果您发现您的账号或个人信息出现异常情况，请立即通过本应用的反馈渠道与我们联系。
+                    </p>
+                </div>
+            </section>
+
+            <!-- 第五部分 -->
+            <section id="section5" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-user-circle mr-3"></i>五、您的权利
+                </h2>
+                <p class="mb-4 text-gray-700">
+                    作为信息主体，您依法享有以下权利：
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-neutral p-4 rounded-lg border border-primary/10">
+                        <h3 class="font-semibold mb-2 text-primary flex items-center">
+                            <i class="fa fa-eye mr-2"></i>知情权
+                        </h3>
+                        <p class="text-gray-700 text-sm">
+                            您有权了解我们收集、使用、共享和存储您个人信息的详细情况，本隐私政策已对此进行了全面、详细的说明。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-neutral p-4 rounded-lg border border-primary/10">
+                        <h3 class="font-semibold mb-2 text-primary flex items-center">
+                            <i class="fa fa-search mr-2"></i>访问权
+                        </h3>
+                        <p class="text-gray-700 text-sm">
+                            您可以通过本应用内的相关设置或联系我们的客服团队，访问您在本应用中提供的个人信息。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-neutral p-4 rounded-lg border border-primary/10">
+                        <h3 class="font-semibold mb-2 text-primary flex items-center">
+                            <i class="fa fa-pencil mr-2"></i>更正权
+                        </h3>
+                        <p class="text-gray-700 text-sm">
+                            如果您发现我们收集的您的个人信息存在错误或不准确的情况，您有权要求我们进行更正。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-neutral p-4 rounded-lg border border-primary/10">
+                        <h3 class="font-semibold mb-2 text-primary flex items-center">
+                            <i class="fa fa-trash mr-2"></i>删除权
+                        </h3>
+                        <p class="text-gray-700 text-sm">
+                            在符合法律法规规定的情形下，您有权要求我们删除您的个人信息，例如当您注销账号时。
+                        </p>
+                    </div>
+                    
+                    <div class="bg-neutral p-4 rounded-lg border border-primary/10 md:col-span-2">
+                        <h3 class="font-semibold mb-2 text-primary flex items-center">
+                            <i class="fa fa-undo mr-2"></i>撤回同意权
+                        </h3>
+                        <p class="text-gray-700 text-sm">
+                            对于需要您授权同意才能收集和使用的个人信息，您有权随时撤回您的同意。您可以通过修改应用内的隐私设置或联系我们的客服来完成撤回操作。撤回同意后，我们将不再基于该授权继续收集和使用相关信息，但不影响我们在您撤回同意之前已进行的合法处理行为。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 第六部分 -->
+            <section id="section6" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-child mr-3"></i>六、未成年人隐私保护
+                </h2>
+                <div class="bg-blue-50 border-l-4 border-blue-400 p-4 rounded-r-lg">
+                    <p class="text-gray-700">
+                        本应用非常重视对未成年人个人信息的保护。我们不会主动收集未成年人的个人信息。如果我们发现我们意外收集了未成年人的个人信息，我们将立即采取措施删除相关信息。如果您是未成年人的监护人，并且发现您的孩子向我们提供了个人信息，请您及时通过本应用的反馈渠道与我们联系，我们将协助您处理相关事宜，确保未成年人的个人信息得到妥善保护。
+                    </p>
+                </div>
+            </section>
+
+            <!-- 第七部分 -->
+            <section id="section7" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-refresh mr-3"></i>七、隐私政策的变更
+                </h2>
+                <p class="text-gray-700">
+                    我们可能会根据法律法规的更新、业务发展的需要或其他合理原因对本隐私政策进行修订。每次修订后的隐私政策将在本应用内显著位置公布，并更新生效日期。如果隐私政策的变更涉及到对您个人信息使用方式的重大改变（例如扩大信息收集范围、改变信息共享方式等），我们将通过应用内通知、推送消息或其他合适的方式通知您。在隐私政策变更后，您继续使用本应用即表示您同意接受变更后的隐私政策约束。
+                </p>
+            </section>
+
+            <!-- 第八部分 -->
+            <section id="section8" class="bg-white rounded-xl shadow-md p-6 md:p-8 scroll-mt-24">
+                <h2 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i class="fa fa-envelope mr-3"></i>八、联系我们
+                </h2>
+                <p class="mb-4 text-gray-700">
+                    如果您对本隐私政策或我们处理您个人信息的方式有任何疑问、意见或建议，或者您希望行使上述提到的各项权利，您可以通过以下方式与我们联系：
+                </p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <div class="bg-primary/10 p-3 rounded-full mr-4">
+                            <i class="fa fa-at text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-dark">电子邮箱</h3>
+                            <p class="text-gray-700">[具体邮箱地址]</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-primary/10 p-3 rounded-full mr-4">
+                            <i class="fa fa-comment text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-dark">应用内反馈</h3>
+                            <p class="text-gray-700">您可以在本应用的 "设置"-"意见反馈" 中提交您的问题和反馈。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="mt-6 text-gray-700">
+                    我们将在收到您的反馈后尽快与您联系，并在合理的时间内（一般不超过 15 个工作日）处理并回复您的问题。
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8 mt-16">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa fa-shield text-secondary text-xl"></i>
+                        <span class="font-bold text-lg">紫微自解</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">保护您的隐私，是我们的责任</p>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    &copy; [年份] 紫微自解 版权所有
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 回到顶部按钮
+        document.getElementById('scrollToTop').addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 滚动时显示/隐藏回到顶部按钮
+        window.addEventListener('scroll', function() {
+            const scrollToTopBtn = document.getElementById('scrollToTop');
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.remove('opacity-0');
+                scrollToTopBtn.classList.add('opacity-100');
+            } else {
+                scrollToTopBtn.classList.remove('opacity-100');
+                scrollToTopBtn.classList.add('opacity-0');
+            }
+        });
+
+        // 添加滚动动画效果
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
